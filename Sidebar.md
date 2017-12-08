@@ -1,2 +1,0 @@
-# Unrelated Individuals
-# Related individuals
