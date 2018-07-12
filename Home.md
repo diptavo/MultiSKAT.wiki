@@ -108,6 +108,6 @@ out1 <- MultiSKAT(obj.null,Genotypes,Sigma_p = cov(Phenotypes),verbose = FALSE)
 ```
 All the omnibus tests (minP and minPcom) can be carried out in a similar fashion with related individuals.
 
-Ref: Dutta, D. et al. Multi-SKAT: General framework to test multiple phenotype associations of rare variants. Preprint : BiorXiv. (Submitted)
+Ref: [Diptavo Dutta, Laura Scott, Michael Boehnke, Seunggeun Lee. *Multi-SKAT: General framework to test multiple phenotype associations of rare variants*]( https://t.co/pxA9W8CZ0S)
 
 *Please direct any questions to diptavo@umich.edu*
